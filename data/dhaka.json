@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-04T17:35:52.060723"
+      "scraped_at": "2026-12-05T00:25:41.521913"
     },
     "date": {
       "full": {
@@ -29,13 +29,13 @@
     "prayer_times": {
       "fajr": {
         "label_bn": "ফজর",
-        "time_bn": "০৫:০৫ - ০৬:২৪",
-        "time_en": "05:05 - 06:24",
-        "start": "05:05",
-        "end": "06:24"
+        "time_bn": "০৫:০৬ - ০৬:২৫",
+        "time_en": "05:06 - 06:25",
+        "start": "05:06",
+        "end": "06:25"
       },
       "dhuhr": {
-        "label_bn": "জুমা",
+        "label_bn": "যুহর",
         "time_bn": "১১:৪৯ - ০৩:৩৪",
         "time_en": "11:49 - 03:34",
         "start": "11:49",
@@ -66,10 +66,10 @@
     "forbidden_times": {
       "sunrise": {
         "label_bn": "সূর্যোদয়",
-        "time_bn": "০৬:২৫ - ০৬:৪০",
-        "time_en": "06:25 - 06:40",
-        "start": "06:25",
-        "end": "06:40"
+        "time_bn": "০৬:২৬ - ০৬:৪১",
+        "time_en": "06:26 - 06:41",
+        "start": "06:26",
+        "end": "06:41"
       },
       "noon": {
         "label_bn": "দুপুর",
@@ -89,23 +89,23 @@
     "nafl_times": {
       "tahajjud": {
         "label_bn": "তাহাজ্জুদ",
-        "time_bn": "০৫:০৪",
-        "time_en": "05:04",
-        "start": "05:04",
+        "time_bn": "০৫:০৫",
+        "time_en": "05:05",
+        "start": "05:05",
         "end": ""
       },
       "ishraq": {
         "label_bn": "ইশরাক",
-        "time_bn": "০৬:৪১ - ১১:৪২",
-        "time_en": "06:41 - 11:42",
-        "start": "06:41",
+        "time_bn": "০৬:৪২ - ১১:৪২",
+        "time_en": "06:42 - 11:42",
+        "start": "06:42",
         "end": "11:42"
       },
       "chasht": {
         "label_bn": "চাশত",
-        "time_bn": "০৬:৪১ - ১১:৪২",
-        "time_en": "06:41 - 11:42",
-        "start": "06:41",
+        "time_bn": "০৬:৪২ - ১১:৪২",
+        "time_en": "06:42 - 11:42",
+        "start": "06:42",
         "end": "11:42"
       }
     }
