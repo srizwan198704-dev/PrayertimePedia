@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-05T17:38:36.061098"
+      "scraped_at": "2026-12-05T23:40:03.170282"
     },
     "date": {
       "full": {
@@ -36,9 +36,9 @@
       },
       "dhuhr": {
         "label_bn": "যুহর",
-        "time_bn": "১১:৪৯ - ০৩:৩৪",
-        "time_en": "11:49 - 03:34",
-        "start": "11:49",
+        "time_bn": "১১:৫০ - ০৩:৩৪",
+        "time_en": "11:50 - 03:34",
+        "start": "11:50",
         "end": "03:34"
       },
       "asr": {
@@ -57,10 +57,10 @@
       },
       "isha": {
         "label_bn": "ইশা",
-        "time_bn": "০৬:৩১ - ০৫:০৫",
-        "time_en": "06:31 - 05:05",
+        "time_bn": "০৬:৩১ - ০৫:০৬",
+        "time_en": "06:31 - 05:06",
         "start": "06:31",
-        "end": "05:05"
+        "end": "05:06"
       }
     },
     "forbidden_times": {
@@ -73,10 +73,10 @@
       },
       "noon": {
         "label_bn": "দুপুর",
-        "time_bn": "১১:৪৩ - ১১:৪৮",
-        "time_en": "11:43 - 11:48",
-        "start": "11:43",
-        "end": "11:48"
+        "time_bn": "১১:৪৪ - ১১:৪৯",
+        "time_en": "11:44 - 11:49",
+        "start": "11:44",
+        "end": "11:49"
       },
       "sunset": {
         "label_bn": "সূর্যাস্ত",
@@ -96,17 +96,17 @@
       },
       "ishraq": {
         "label_bn": "ইশরাক",
-        "time_bn": "০৬:৪২ - ১১:৪২",
-        "time_en": "06:42 - 11:42",
+        "time_bn": "০৬:৪২ - ১১:৪৩",
+        "time_en": "06:42 - 11:43",
         "start": "06:42",
-        "end": "11:42"
+        "end": "11:43"
       },
       "chasht": {
         "label_bn": "চাশত",
-        "time_bn": "০৬:৪২ - ১১:৪২",
-        "time_en": "06:42 - 11:42",
+        "time_bn": "০৬:৪২ - ১১:৪৩",
+        "time_en": "06:42 - 11:43",
         "start": "06:42",
-        "end": "11:42"
+        "end": "11:43"
       }
     }
   }
