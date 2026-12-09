@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-08T15:03:43.009265"
+      "scraped_at": "2026-12-09T01:33:25.777469"
     },
     "date": {
       "full": {
@@ -57,10 +57,10 @@
       },
       "isha": {
         "label_bn": "ইশা",
-        "time_bn": "০৬:৩২ - ০৫:০৭",
-        "time_en": "06:32 - 05:07",
+        "time_bn": "০৬:৩২ - ০৫:০৮",
+        "time_en": "06:32 - 05:08",
         "start": "06:32",
-        "end": "05:07"
+        "end": "05:08"
       }
     },
     "forbidden_times": {
