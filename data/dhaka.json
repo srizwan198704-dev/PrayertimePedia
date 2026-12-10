@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-09T13:59:58.019153"
+      "scraped_at": "2026-12-10T04:58:00.162409"
     },
     "date": {
       "full": {
@@ -29,16 +29,16 @@
     "prayer_times": {
       "fajr": {
         "label_bn": "ফজর",
-        "time_bn": "০৫:০৮ - ০৬:২৭",
-        "time_en": "05:08 - 06:27",
-        "start": "05:08",
-        "end": "06:27"
+        "time_bn": "০৫:০৯ - ০৬:২৮",
+        "time_en": "05:09 - 06:28",
+        "start": "05:09",
+        "end": "06:28"
       },
       "dhuhr": {
         "label_bn": "যুহর",
-        "time_bn": "১১:৫১ - ০৩:৩৫",
-        "time_en": "11:51 - 03:35",
-        "start": "11:51",
+        "time_bn": "১১:৫২ - ০৩:৩৫",
+        "time_en": "11:52 - 03:35",
+        "start": "11:52",
         "end": "03:35"
       },
       "asr": {
@@ -50,33 +50,33 @@
       },
       "maghrib": {
         "label_bn": "মাগরিব",
-        "time_bn": "০৫:১৩ - ০৬:৩১",
-        "time_en": "05:13 - 06:31",
+        "time_bn": "০৫:১৩ - ০৬:৩২",
+        "time_en": "05:13 - 06:32",
         "start": "05:13",
-        "end": "06:31"
+        "end": "06:32"
       },
       "isha": {
         "label_bn": "ইশা",
-        "time_bn": "০৬:৩২ - ০৫:০৮",
-        "time_en": "06:32 - 05:08",
-        "start": "06:32",
+        "time_bn": "০৬:৩৩ - ০৫:০৮",
+        "time_en": "06:33 - 05:08",
+        "start": "06:33",
         "end": "05:08"
       }
     },
     "forbidden_times": {
       "sunrise": {
         "label_bn": "সূর্যোদয়",
-        "time_bn": "০৬:২৮ - ০৬:৪৩",
-        "time_en": "06:28 - 06:43",
-        "start": "06:28",
-        "end": "06:43"
+        "time_bn": "০৬:২৯ - ০৬:৪৪",
+        "time_en": "06:29 - 06:44",
+        "start": "06:29",
+        "end": "06:44"
       },
       "noon": {
         "label_bn": "দুপুর",
-        "time_bn": "১১:৪৫ - ১১:৫০",
-        "time_en": "11:45 - 11:50",
-        "start": "11:45",
-        "end": "11:50"
+        "time_bn": "১১:৪৬ - ১১:৫১",
+        "time_en": "11:46 - 11:51",
+        "start": "11:46",
+        "end": "11:51"
       },
       "sunset": {
         "label_bn": "সূর্যাস্ত",
@@ -89,24 +89,24 @@
     "nafl_times": {
       "tahajjud": {
         "label_bn": "তাহাজ্জুদ",
-        "time_bn": "০৫:০৭",
-        "time_en": "05:07",
-        "start": "05:07",
+        "time_bn": "০৫:০৮",
+        "time_en": "05:08",
+        "start": "05:08",
         "end": ""
       },
       "ishraq": {
         "label_bn": "ইশরাক",
-        "time_bn": "০৬:৪৪ - ১১:৪৪",
-        "time_en": "06:44 - 11:44",
-        "start": "06:44",
-        "end": "11:44"
+        "time_bn": "০৬:৪৫ - ১১:৪৫",
+        "time_en": "06:45 - 11:45",
+        "start": "06:45",
+        "end": "11:45"
       },
       "chasht": {
         "label_bn": "চাশত",
-        "time_bn": "০৬:৪৪ - ১১:৪৪",
-        "time_en": "06:44 - 11:44",
-        "start": "06:44",
-        "end": "11:44"
+        "time_bn": "০৬:৪৫ - ১১:৪৫",
+        "time_en": "06:45 - 11:45",
+        "start": "06:45",
+        "end": "11:45"
       }
     }
   }
