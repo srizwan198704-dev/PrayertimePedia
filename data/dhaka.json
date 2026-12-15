@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-14T15:05:48.683345"
+      "scraped_at": "2026-12-15T12:21:35.964025"
     },
     "date": {
       "full": {
@@ -29,30 +29,30 @@
     "prayer_times": {
       "fajr": {
         "label_bn": "ফজর",
-        "time_bn": "০৫:১১ - ০৬:৩১",
-        "time_en": "05:11 - 06:31",
-        "start": "05:11",
+        "time_bn": "০৫:১২ - ০৬:৩১",
+        "time_en": "05:12 - 06:31",
+        "start": "05:12",
         "end": "06:31"
       },
       "dhuhr": {
         "label_bn": "যুহর",
-        "time_bn": "১১:৫৪ - ০৩:৩৬",
-        "time_en": "11:54 - 03:36",
+        "time_bn": "১১:৫৪ - ০৩:৩৭",
+        "time_en": "11:54 - 03:37",
         "start": "11:54",
-        "end": "03:36"
+        "end": "03:37"
       },
       "asr": {
         "label_bn": "আসর",
-        "time_bn": "০৩:৩৭ - ০৫:১৩",
-        "time_en": "03:37 - 05:13",
-        "start": "03:37",
-        "end": "05:13"
+        "time_bn": "০৩:৩৮ - ০৫:১৪",
+        "time_en": "03:38 - 05:14",
+        "start": "03:38",
+        "end": "05:14"
       },
       "maghrib": {
         "label_bn": "মাগরিব",
-        "time_bn": "০৫:১৪ - ০৬:৩৩",
-        "time_en": "05:14 - 06:33",
-        "start": "05:14",
+        "time_bn": "০৫:১৫ - ০৬:৩৩",
+        "time_en": "05:15 - 06:33",
+        "start": "05:15",
         "end": "06:33"
       },
       "isha": {
@@ -80,18 +80,18 @@
       },
       "sunset": {
         "label_bn": "সূর্যাস্ত",
-        "time_bn": "০৪:৫৮ - ০৫:১৩",
-        "time_en": "04:58 - 05:13",
-        "start": "04:58",
-        "end": "05:13"
+        "time_bn": "০৪:৫৯ - ০৫:১৪",
+        "time_en": "04:59 - 05:14",
+        "start": "04:59",
+        "end": "05:14"
       }
     },
     "nafl_times": {
       "tahajjud": {
         "label_bn": "তাহাজ্জুদ",
-        "time_bn": "০৫:১০",
-        "time_en": "05:10",
-        "start": "05:10",
+        "time_bn": "০৫:১১",
+        "time_en": "05:11",
+        "start": "05:11",
         "end": ""
       },
       "ishraq": {
