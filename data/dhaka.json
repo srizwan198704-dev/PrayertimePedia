@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-17T17:28:59.892418"
+      "scraped_at": "2026-12-17T21:39:48.645396"
     },
     "date": {
       "full": {
@@ -29,13 +29,13 @@
     "prayer_times": {
       "fajr": {
         "label_bn": "ফজর",
-        "time_bn": "০৫:১৩ - ০৬:৩২",
-        "time_en": "05:13 - 06:32",
+        "time_bn": "০৫:১৩ - ০৬:৩৩",
+        "time_en": "05:13 - 06:33",
         "start": "05:13",
-        "end": "06:32"
+        "end": "06:33"
       },
       "dhuhr": {
-        "label_bn": "যুহর",
+        "label_bn": "জুমা",
         "time_bn": "১১:৫৫ - ০৩:৩৮",
         "time_en": "11:55 - 03:38",
         "start": "11:55",
@@ -50,26 +50,26 @@
       },
       "maghrib": {
         "label_bn": "মাগরিব",
-        "time_bn": "০৫:১৬ - ০৬:৩৪",
-        "time_en": "05:16 - 06:34",
+        "time_bn": "০৫:১৬ - ০৬:৩৫",
+        "time_en": "05:16 - 06:35",
         "start": "05:16",
-        "end": "06:34"
+        "end": "06:35"
       },
       "isha": {
         "label_bn": "ইশা",
-        "time_bn": "০৬:৩৫ - ০৫:১২",
-        "time_en": "06:35 - 05:12",
-        "start": "06:35",
-        "end": "05:12"
+        "time_bn": "০৬:৩৬ - ০৫:১৩",
+        "time_en": "06:36 - 05:13",
+        "start": "06:36",
+        "end": "05:13"
       }
     },
     "forbidden_times": {
       "sunrise": {
         "label_bn": "সূর্যোদয়",
-        "time_bn": "০৬:৩৩ - ০৬:৪৮",
-        "time_en": "06:33 - 06:48",
-        "start": "06:33",
-        "end": "06:48"
+        "time_bn": "০৬:৩৪ - ০৬:৪৯",
+        "time_en": "06:34 - 06:49",
+        "start": "06:34",
+        "end": "06:49"
       },
       "noon": {
         "label_bn": "দুপুর",
@@ -96,16 +96,16 @@
       },
       "ishraq": {
         "label_bn": "ইশরাক",
-        "time_bn": "০৬:৪৯ - ১১:৪৮",
-        "time_en": "06:49 - 11:48",
-        "start": "06:49",
+        "time_bn": "০৬:৫০ - ১১:৪৮",
+        "time_en": "06:50 - 11:48",
+        "start": "06:50",
         "end": "11:48"
       },
       "chasht": {
         "label_bn": "চাশত",
-        "time_bn": "০৬:৪৯ - ১১:৪৮",
-        "time_en": "06:49 - 11:48",
-        "start": "06:49",
+        "time_bn": "০৬:৫০ - ১১:৪৮",
+        "time_en": "06:50 - 11:48",
+        "start": "06:50",
         "end": "11:48"
       }
     }
