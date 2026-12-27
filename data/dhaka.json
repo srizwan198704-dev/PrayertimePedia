@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-27T17:13:21.673006"
+      "scraped_at": "2026-12-27T21:44:50.122198"
     },
     "date": {
       "full": {
@@ -29,10 +29,10 @@
     "prayer_times": {
       "fajr": {
         "label_bn": "ফজর",
-        "time_bn": "০৫:১৮ - ০৬:৩৭",
-        "time_en": "05:18 - 06:37",
+        "time_bn": "০৫:১৮ - ০৬:৩৮",
+        "time_en": "05:18 - 06:38",
         "start": "05:18",
-        "end": "06:37"
+        "end": "06:38"
       },
       "dhuhr": {
         "label_bn": "যুহর",
@@ -50,26 +50,26 @@
       },
       "maghrib": {
         "label_bn": "মাগরিব",
-        "time_bn": "০৫:২১ - ০৬:৩৯",
-        "time_en": "05:21 - 06:39",
+        "time_bn": "০৫:২১ - ০৬:৪০",
+        "time_en": "05:21 - 06:40",
         "start": "05:21",
-        "end": "06:39"
+        "end": "06:40"
       },
       "isha": {
         "label_bn": "ইশা",
-        "time_bn": "০৬:৪০ - ০৫:১৭",
-        "time_en": "06:40 - 05:17",
-        "start": "06:40",
+        "time_bn": "০৬:৪১ - ০৫:১৭",
+        "time_en": "06:41 - 05:17",
+        "start": "06:41",
         "end": "05:17"
       }
     },
     "forbidden_times": {
       "sunrise": {
         "label_bn": "সূর্যোদয়",
-        "time_bn": "০৬:৩৮ - ০৬:৫৩",
-        "time_en": "06:38 - 06:53",
-        "start": "06:38",
-        "end": "06:53"
+        "time_bn": "০৬:৩৯ - ০৬:৫৪",
+        "time_en": "06:39 - 06:54",
+        "start": "06:39",
+        "end": "06:54"
       },
       "noon": {
         "label_bn": "দুপুর",
@@ -96,16 +96,16 @@
       },
       "ishraq": {
         "label_bn": "ইশরাক",
-        "time_bn": "০৬:৫৪ - ১১:৫৩",
-        "time_en": "06:54 - 11:53",
-        "start": "06:54",
+        "time_bn": "০৬:৫৫ - ১১:৫৩",
+        "time_en": "06:55 - 11:53",
+        "start": "06:55",
         "end": "11:53"
       },
       "chasht": {
         "label_bn": "চাশত",
-        "time_bn": "০৬:৫৪ - ১১:৫৩",
-        "time_en": "06:54 - 11:53",
-        "start": "06:54",
+        "time_bn": "০৬:৫৫ - ১১:৫৩",
+        "time_en": "06:55 - 11:53",
+        "start": "06:55",
         "end": "11:53"
       }
     }
