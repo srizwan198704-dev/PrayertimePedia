@@ -10,7 +10,7 @@
         "timezone": "Asia/Dhaka"
       },
       "source_url": "https://muslimbangla.com/world/BD/prayer-times-Narayanganj",
-      "scraped_at": "2026-12-29T11:53:44.224679"
+      "scraped_at": "2026-12-29T19:28:13.210850"
     },
     "date": {
       "full": {
@@ -29,37 +29,37 @@
     "prayer_times": {
       "fajr": {
         "label_bn": "ফজর",
-        "time_bn": "০৫:১৮ - ০৬:৩৮",
-        "time_en": "05:18 - 06:38",
-        "start": "05:18",
+        "time_bn": "০৫:১৯ - ০৬:৩৮",
+        "time_en": "05:19 - 06:38",
+        "start": "05:19",
         "end": "06:38"
       },
       "dhuhr": {
         "label_bn": "যুহর",
-        "time_bn": "১২:০১ - ০৩:৪৪",
-        "time_en": "12:01 - 03:44",
+        "time_bn": "১২:০১ - ০৩:৪৫",
+        "time_en": "12:01 - 03:45",
         "start": "12:01",
-        "end": "03:44"
+        "end": "03:45"
       },
       "asr": {
         "label_bn": "আসর",
-        "time_bn": "০৩:৪৫ - ০৫:২১",
-        "time_en": "03:45 - 05:21",
-        "start": "03:45",
+        "time_bn": "০৩:৪৬ - ০৫:২১",
+        "time_en": "03:46 - 05:21",
+        "start": "03:46",
         "end": "05:21"
       },
       "maghrib": {
         "label_bn": "মাগরিব",
-        "time_bn": "০৫:২২ - ০৬:৪০",
-        "time_en": "05:22 - 06:40",
+        "time_bn": "০৫:২২ - ০৬:৪১",
+        "time_en": "05:22 - 06:41",
         "start": "05:22",
-        "end": "06:40"
+        "end": "06:41"
       },
       "isha": {
         "label_bn": "ইশা",
-        "time_bn": "০৬:৪১ - ০৫:১৮",
-        "time_en": "06:41 - 05:18",
-        "start": "06:41",
+        "time_bn": "০৬:৪২ - ০৫:১৮",
+        "time_en": "06:42 - 05:18",
+        "start": "06:42",
         "end": "05:18"
       }
     },
@@ -89,9 +89,9 @@
     "nafl_times": {
       "tahajjud": {
         "label_bn": "তাহাজ্জুদ",
-        "time_bn": "০৫:১৭",
-        "time_en": "05:17",
-        "start": "05:17",
+        "time_bn": "০৫:১৮",
+        "time_en": "05:18",
+        "start": "05:18",
         "end": ""
       },
       "ishraq": {
